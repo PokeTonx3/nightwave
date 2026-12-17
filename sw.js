@@ -1,5 +1,5 @@
 // Keeps the app available offline: network first, saved copy when there is no connection.
-const CACHE = "nightwave-v4";
+const CACHE = "nightwave-v5";
 const FILES = ["./Nightwave.html", "./manifest.webmanifest", "./icon.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 // Only old app files are removed: playlists, songs and settings live elsewhere and are not touched.
